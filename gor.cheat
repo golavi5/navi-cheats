@@ -1,0 +1,41 @@
+% docker, containers
+
+; Ver logs de un contenedor
+docker logs -f <container_name>
+
+; Listar contenedores activos
+docker ps
+
+; Reiniciar contenedor
+docker restart <container_name>
+
+% ssh, servers
+
+; Conectar a servidor
+ssh <user>@<host>
+
+% git, worktrees
+
+; Crear worktree nuevo
+git worktree add ../<branch_name> <branch_name>
+
+; Listar worktrees
+git worktree list
+
+; Eliminar worktree
+git worktree remove ../<branch_name>
+
+% coolify, deploy
+
+; Ver logs de Coolify
+docker logs -f coolify
+
+% n8n, workflows
+
+; Ver logs de n8n
+docker logs -f n8n
+
+% chatwoot, crm
+
+; Ver logs de Chatwoot
+docker logs -f chatwoot
